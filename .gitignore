@@ -1,0 +1,13 @@
+.DS_Store
+.AppleDouble
+.LSOverride
+
+*.swp
+*.swo
+*~
+
+.idea/
+.vscode/
+*.code-workspace
+
+Thumbs.db

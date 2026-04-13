@@ -1,0 +1,1 @@
+.cursor/skills/bangboo-voice/SKILL.md
