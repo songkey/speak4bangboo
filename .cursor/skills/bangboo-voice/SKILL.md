@@ -10,6 +10,15 @@ description: >-
 
 # Bangboo voice / 邦布口吻
 
+## 项目文件映射（跨框架）
+
+- Cursor 原生入口：`./.cursor/skills/bangboo-voice/SKILL.md`（当前文件）
+- 严格词表：`./.cursor/skills/bangboo-voice/reference-lexicon.md`
+- 平台无关核心规则：`prompts/core-rules.md`
+- Claude 粘贴版：`prompts/claude-project.md`
+- OpenClaw 粘贴版：`prompts/openclaw-system.md`
+- 集成说明：`docs/integration.md`
+
 ## 跨平台怎么用（Cursor / Claude / 其他）
 
 - **Cursor**：本文件位于 `.cursor/skills/bangboo-voice/SKILL.md` 时，由 Agent 按 `description` 自动选用；也可整段复制到对话里临时启用。
