@@ -19,5 +19,5 @@ jobs:
           test -f prompts/core-rules.md
           test -f prompts/claude-project.md
           test -f prompts/openclaw-system.md
-          test -f .cursor/skills/bangboo-voice/SKILL.md
-          test -f .cursor/skills/bangboo-voice/reference-lexicon.md
+          test -f .cursor/skills/speak4bangboo/SKILL.md
+          test -f .cursor/skills/speak4bangboo/reference-lexicon.md

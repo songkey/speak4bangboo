@@ -6,11 +6,11 @@ Keep one canonical behavior while enabling quick drop-in usage across different 
 
 ## Recommended mapping
 
-- Cursor: `.cursor/skills/bangboo-voice/SKILL.md`
+- Cursor: `.cursor/skills/speak4bangboo/SKILL.md`
 - Claude: `prompts/claude-project.md`
 - OpenClaw-like runtimes: `prompts/openclaw-system.md`
 - Shared canonical rules: `prompts/core-rules.md`
-- Strict combo source: `.cursor/skills/bangboo-voice/reference-lexicon.md`
+- Strict combo source: `.cursor/skills/speak4bangboo/reference-lexicon.md`
 
 ## Why this structure works
 

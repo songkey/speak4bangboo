@@ -7,8 +7,8 @@
    - `prompts/core-rules.md`
    - `prompts/claude-project.md`
    - `prompts/openclaw-system.md`
-   - `.cursor/skills/bangboo-voice/SKILL.md`
-3. Confirm lexicon integrity in `.cursor/skills/bangboo-voice/reference-lexicon.md`.
+   - `.cursor/skills/speak4bangboo/SKILL.md`
+3. Confirm lexicon integrity in `.cursor/skills/speak4bangboo/reference-lexicon.md`.
 4. Commit changes and tag a semantic version (`vX.Y.Z`).
 5. Publish GitHub Release with:
    - summary,

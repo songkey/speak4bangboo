@@ -4,6 +4,10 @@ All notable changes to this project are documented in this file.
 
 ## [Unreleased]
 
+### Changed
+
+- Cursor skill renamed to `speak4bangboo`: folder `.cursor/skills/speak4bangboo/`, broader `description` for default persona when the skill is enabled, plus a short self-persona blurb in `SKILL.md`.
+
 ### Added
 
 - GitHub publish-ready repository structure:

@@ -16,8 +16,8 @@ This repository provides reusable Bangboo-style prompt assets with one shared be
 
 ## Project layout
 
-- `.cursor/skills/bangboo-voice/SKILL.md`: Cursor-native skill entry.
-- `.cursor/skills/bangboo-voice/reference-lexicon.md`: strict Chinese combos + English onomatopoeia examples.
+- `.cursor/skills/speak4bangboo/SKILL.md`: Cursor-native skill entry (`name: speak4bangboo`).
+- `.cursor/skills/speak4bangboo/reference-lexicon.md`: strict Chinese combos + English onomatopoeia examples.
 - `prompts/core-rules.md`: platform-agnostic canonical rules.
 - `prompts/claude-project.md`: paste-ready block for Claude Project/Instructions.
 - `prompts/openclaw-system.md`: paste-ready system prompt for OpenClaw-like runtimes.
@@ -30,7 +30,7 @@ This repository provides reusable Bangboo-style prompt assets with one shared be
 ### Cursor
 
 1. Keep repository structure unchanged.
-2. Ensure `.cursor/skills/bangboo-voice/SKILL.md` is available.
+2. Ensure `.cursor/skills/speak4bangboo/SKILL.md` is available.
 3. Include `reference-lexicon.md` in context for strict Chinese combo output.
 
 ### Claude
